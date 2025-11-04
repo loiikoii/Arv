@@ -45,13 +45,13 @@ namespace Arv1.Vehicles
             }
 
         }
-        public override void StartEngine()
+        public override void StartEngine() //Starts enginesound override
         {
             Console.WriteLine($"Din {Brand} {Model} startade");
             Console.WriteLine("Brum");
         }
         
-        public void SpecialAddition()
+        public void SpecialAddition() //Checks the brake durability left.
         {
             int brake = rnd.Next(1, Brakes);
             Console.WriteLine($"Dina bromsar är på {brake}%");

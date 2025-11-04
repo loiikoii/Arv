@@ -17,7 +17,7 @@ namespace Arv1.Vehicles
         
         public void choice()
         {
-            int drain = rnd.Next(0, BatteryCharge);
+            int drain = rnd.Next(0, BatteryCharge + 5);
             int menuChoice = 0;
             Console.WriteLine($"Vad vill du göra med din {Brand}?\n" +
                 $"1. Visa info\n" +
@@ -38,9 +38,15 @@ namespace Arv1.Vehicles
                     case 2:
                         StartEngine();
                         BatteryCharge = BatteryCharge - drain;
-                        if (drain < 40)
+                        if (drain > 40)
                         {
                             Console.WriteLine("Där drogs väldigt mycket på väldigt lite tid... du borde skaffat en vanlig bil istället...");
+                        }
+                        if (BatteryCharge <= 0)
+                        {
+                            Console.WriteLine("Din bil är urladdad.");
+                            BatteryCharge = 0;
+                            VehicleWorking = false;
                         }
                         break;
                     case 3:
@@ -63,12 +69,19 @@ namespace Arv1.Vehicles
             }
 
         }
-        public override void StartEngine()
+        public override void StartEngine() //Starts "Engine sound" override
         {
+            if (BatteryCharge != 0) //if the car is charged then start this
+            {
             Console.WriteLine("Din tesla startade och du tog en liten runda.\n" +
                 "Zzzzt");
+            }
+            else //Otherwise this
+            {
+                Console.WriteLine($"Bilen ville inte starta, {BatteryCharge}% av batteriet är kvar");
+            }
         }
-       public void AutopilotToggle()
+       public void AutopilotToggle() //Starts/turns off the autopilot.
         {
             if (Autopilot == true)
             {

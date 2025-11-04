@@ -14,23 +14,23 @@ namespace Arv1
         {
             BatteryCharge = _BatteryCharge;
         }
-        public void Refuel()
+        public void Refuel() 
         {
             Console.WriteLine("*Folk kollade konstigt på dig när du försökte hälla bensin i din elbil*");
         }
-        public void Recharge()
+        public void Recharge() //Recharges the battery to 100%
         {
             Console.WriteLine("Nu är sladden i, nu måste man bara vänta i en evighet.");
             Spinner("Charging", 16, 80);
 
         }
-        public void BatteryLevel()
+        public void BatteryLevel() //Prints Battery level
         {
 
             Console.WriteLine($"Du har {BatteryCharge}% Kvar");
         }
 
-        public void Spinner(string prefix = "Processing", int spins = 12, int delayMs = 100)
+        public void Spinner(string prefix, int spins = 12, int delayMs = 100) //Random false loading
         {
             char[] spin = new char[] { '|', '/', '-', '\\' };
             for (int i = 0; i < spins; i++)

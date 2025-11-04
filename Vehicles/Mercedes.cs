@@ -48,7 +48,7 @@ namespace Arv1.Vehicles
             }
 
         }
-        public override void StartEngine()
+        public override void StartEngine() //Starts the Engine sound override
         {
             if (VehicleWorking == false)
             {
@@ -61,7 +61,7 @@ namespace Arv1.Vehicles
             }
         }
 
-        public void AutoPark()
+        public void AutoPark() //Starts the Autopark function (Which I hope it has)
         {
             if (VehicleWorking)
             {
@@ -102,7 +102,7 @@ namespace Arv1.Vehicles
                 Console.WriteLine("Din bil funkar inte.");
             }
         }
-        public void Suspension()
+        public void Suspension() //Choose what suspension level you want, doesn't matter that much.
         {
             Console.WriteLine("Vilket läge vill du ha?\n" +
                 "1. Comfort\n" +

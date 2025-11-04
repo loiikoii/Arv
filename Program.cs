@@ -6,6 +6,7 @@ namespace Arv1
     {
         static void Main(string[] args)
         {
+            
             var Vw = new VilgotsVw(183, 4, 10000, 2007, "Volkswagen", "Golf 1.6", true, 100 );
             var mercedes = new Mercedes(250, 4, 20000, 2017, "Mercedes", "GLS", true, "Comfort");
             var reliant = new Reliant(250, 3, 100000, 1973, "Reliant", "Robin", true, 0 );
@@ -16,7 +17,7 @@ namespace Arv1
 
 
             int choice = 0;
-            while (choice != 6)
+            while (choice != 6) //Start choice menu.
             {
                 Console.Clear();
                 Console.WriteLine("1. Volkswagen Golf\n" +

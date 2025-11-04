@@ -15,7 +15,7 @@ namespace Arv1.Vehicles
             SuccessfulCurves = _SuccessfulCurves;
 
         }
-        public void choice()
+        public void choice() 
         {
             int menuChoice = 0;
             Console.WriteLine($"Vad vill du göra med din {Brand}?\n" +
@@ -34,7 +34,7 @@ namespace Arv1.Vehicles
                         StartEngine();
                         break;
                     case 3:
-                        Kurva();
+                        Curve();
                         break;
                     case 4:
                         Repair();
@@ -43,7 +43,7 @@ namespace Arv1.Vehicles
             }
 
         }
-        public override void StartEngine()
+       public override void StartEngine() //Starts enginesound override
         {
             if (VehicleWorking == false)
             {
@@ -56,7 +56,7 @@ namespace Arv1.Vehicles
             }
 
         }
-        public void Kurva()
+        public void Curve() //It's challenging taking a curve in a 3-wheeled car
         {
             Random rnd = new Random();
             int curve = rnd.Next(1, 4);

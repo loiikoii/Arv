@@ -29,12 +29,12 @@ namespace Arv1
             Model = _Model;
             VehicleWorking = _VehicleWorking;
         }
-        public virtual void StartEngine()
+        public virtual void StartEngine() 
         {
-            Console.WriteLine("Du försökte starta en bil dom inte finns");
+            Console.WriteLine("Du försökte starta en bil dom inte finns"); 
         }
 
-        public void PrintCar()
+        public void PrintCar() //Prints all info about selected car
         {
             Console.Write($"Märke: {Brand}, Modell: {Model}, År: {Year}, Maxhastighet {MaxSpeed}km/h, Mil: {Miles}, Däck: {NumberOfWheels}st");
             if (VehicleWorking == false)
@@ -43,7 +43,7 @@ namespace Arv1
             }
 
         }
-        public void Repair()
+        public void Repair() //Repair brakes and the Mercedes' parking fails
         {
             Console.Clear();
             Brakes = 101;
